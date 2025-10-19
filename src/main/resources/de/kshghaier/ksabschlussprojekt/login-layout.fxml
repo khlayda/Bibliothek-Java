@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="400.0" prefWidth="408.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.kshghaier.ksabschlussprojekt.gui.login.LoginController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <children>
+      <Label fx:id="loginHeader" alignment="TOP_CENTER" maxWidth="300.0" minWidth="300.0" prefWidth="300.0" text="Login" textAlignment="CENTER" textFill="#b90909">
+         <font>
+            <Font name="JetBrains Mono Light" size="36.0" />
+         </font>
+      </Label>
+      <Label fx:id="UsernameHeader" maxWidth="300.0" minWidth="300.0" prefWidth="300.0" text="Benutzename : ">
+         <font>
+            <Font name="Roboto Light" size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="userName" maxWidth="300.0" minWidth="300.0" prefHeight="40.0" prefWidth="300.0" text="Usernummer*0" />
+      <Label fx:id="passwordHeader" maxWidth="300.0" minWidth="300.0" prefWidth="300.0" text="Passwort : ">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <PasswordField fx:id="password" maxWidth="300.0" minWidth="300.0" prefHeight="40.0" prefWidth="300.0" text="kSJaFx-*0" />
+      <Button fx:id="login" mnemonicParsing="false" onAction="#login" prefHeight="40.0" prefWidth="150.0" text="Login">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+   </children>
+</VBox>
